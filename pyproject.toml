@@ -1,0 +1,46 @@
+[project]
+name = "portfolio-rebalance-lab"
+version = "0.1.0"
+description = "Inverse-volatility, minimum-variance, and drift-aware portfolio rebalance engine with synthetic demo book and optional broker adapter."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11,<3.14"
+authors = [{ name = "Aref Farourke" }]
+keywords = [
+    "portfolio-optimization",
+    "risk-parity",
+    "rebalancing",
+    "quantitative-finance",
+    "python",
+]
+dependencies = [
+    "numpy==2.2.4",
+    "scipy==1.15.2",
+    "pandas==2.2.3",
+    "matplotlib==3.10.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==8.3.5",
+    "ruff==0.11.2",
+]
+
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/portfolio_rebalance_lab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra -q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "B", "UP"]

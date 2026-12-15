@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "description": "100% synthetic educational portfolio book for reproducible rebalance testing.",
+    "currency": "USD",
+    "synthetic": true
+  },
+  "positions": [
+    { "code": "US.SPY", "name": "SPDR S&P 500 ETF", "market_val": 28000.0 },
+    { "code": "US.GLD", "name": "SPDR Gold Shares", "market_val": 12000.0 },
+    { "code": "US.MCHI", "name": "iShares MSCI China ETF", "market_val": 14000.0 },
+    { "code": "US.CQQQ", "name": "Invesco China Technology ETF", "market_val": 10000.0 },
+    { "code": "US.SMH", "name": "VanEck Semiconductor ETF", "market_val": 22000.0 },
+    { "code": "US.SOXX", "name": "iShares Semiconductor ETF", "market_val": 14000.0 }
+  ]
+}
